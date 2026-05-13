@@ -1,0 +1,3 @@
+task | completed
+Solve Python problems | False
+Implementing a group of projects in Python | False
